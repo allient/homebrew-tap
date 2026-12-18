@@ -1,25 +1,25 @@
 class GitGraphTui < Formula
   desc "A Git Graph for the terminal: colored commit graph with context menus for checkout, merge, rebase, cherry-pick, reset and more."
   homepage "https://git-graph-tui.allient.io"
-  version "0.7.3"
+  version "0.7.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.3/git-graph-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "bbd7ce557023a5453d934987941b05c5aa58a87c0dbbb414a80401065ef8aac5"
+      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.4/git-graph-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "c56eb9617a32d663ca78b288880bacac7b273eda7d07748802ddb323ea1037a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.3/git-graph-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "dab0e62d4fd07de1587e332ce5bdb4bebbb59e07ab5e10e95a8778b95e435d59"
+      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.4/git-graph-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "f65eb835c780df27d8aba7a4ea36f07e2f69c6897e4e575388b4a61db7921a8c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.3/git-graph-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a665958f7306c661df7737f269ee3fe51eaf18dc54eba1d4873b679bcd39f4d3"
+      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.4/git-graph-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b4426131f5c51632d8af3d829f18cc8def8cee0ec6d122d70c3d50048a03dca6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.3/git-graph-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c0ea3352507a4b2e47147327025792a5441c4b48c5bd7d4149ad3686c6205e13"
+      url "https://github.com/allient/git-graph-tui/releases/download/v0.7.4/git-graph-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3d5e25a2d3790cba1ea833d3c4abd9fac1ba1bbb63e834993c5c127552773891"
     end
   end
   license "MIT"
